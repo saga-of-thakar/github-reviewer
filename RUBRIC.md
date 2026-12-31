@@ -4,6 +4,8 @@ I made this rubric for a campus hiring drive, for a role that builds AI tools wi
 
 It is written for students. For experienced people I use a [different scale](skill/SKILL.md), where real use and judgement count most.
 
+The step after this one is a [90-minute vibe coding round](VIBE_ROUND.md), where I see how they work.
+
 ## What I was looking for
 
 - **People who solve a real problem quickly**, with whatever works.

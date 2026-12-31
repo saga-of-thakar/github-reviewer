@@ -2,11 +2,12 @@
 
 See your GitHub the way a busy hiring leader sees it, then fix what matters most.
 
-It has three parts:
+It has four parts:
 
 1. **`review_github.py`** collects the facts: missing bio, dead README links, code with no tests, files that may hold secrets, commits that show your private email.
 2. **`skill/SKILL.md`** tells an AI agent how to read the work itself, score it, and rank the fixes.
 3. **[`RUBRIC.md`](RUBRIC.md)** is the rubric I used to decide who to look at first in a campus hiring drive.
+4. **[`VIBE_ROUND.md`](VIBE_ROUND.md)** is the next step I designed: a 90-minute round where people build an app with AI and connect real APIs.
 
 ```sh
 python3 review_github.py your-username
