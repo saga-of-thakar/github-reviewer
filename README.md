@@ -28,7 +28,7 @@ I first made a [rubric for hiring student builders](RUBRIC.md). It reads the cod
 
 I used the method on my own GitHub first. It found things I had stopped seeing, and I fixed them:
 
-- My best story, an agent that approved a leave request as me, was buried in an image. It now leads my profile.
+- My best story, an agent that approved a leave request as me, was buried in an image. It is now on my profile page.
 - A privacy promise in my app did not mention that some browser voices may work online. The app now says so.
 - Two agent instructions I had published had safety gaps. Both are closed.
 - My tests could fail without telling anyone. Now a failure stops the run.
